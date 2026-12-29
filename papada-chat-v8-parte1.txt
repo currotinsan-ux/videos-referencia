@@ -1,0 +1,21 @@
+Genera un vídeo con Muse Video 2, editando el vídeo que te adjunto. 7 segundos, vertical 9:16, 720p, sin audio. Te adjunto: @Video1 = papada-parte1-7s.mp4, @Image1 = papada-mujer8.jpg (la mujer), @Image2 = papada-fondo8.jpg (el baño), @Image3 = papada-tira-detalle.jpg (la tira). Usa este prompt tal cual, sin resumirlo, y entrégame el vídeo aquí:
+
+Edita @Video1, no lo continúes. Sustituye a la mujer por la de @Image1, su ropa y el baño por el de @Image2, en TODOS los planos, desde el primer fotograma hasta el último.
+
+MUJER: es OTRA persona, la de @Image1, con la cara de @Image1: ojos castaños oscuros, cejas castaño rojizo, piel clara con pecas suaves, un aro dorado fino en la nariz, y pelo largo castaño cobrizo con capas y las puntas onduladas, por debajo del pecho. No queda nada de la cara ni del pelo de la mujer de @Video1. También son suyos la nuca, el cuello, las orejas, los brazos y las manos. De @Image1 usa solo a la persona, no el dormitorio.
+
+ROPA: no lleva la camiseta blanca de @Video1. Lleva una camiseta verde bosque lisa, algo desgastada, de manga corta y cuello redondo, la misma de @Image1. Por detrás también es verde lisa. Es la misma prenda en todos los planos y deja la nuca despejada.
+
+BAÑO: es el de @Image2, el mismo en todos los planos: a la izquierda espejo grande, aplique con dos luces y mueble de madera clara con encimera de mármol blanco, grifo de níquel y una planta pequeña; al fondo ducha con mampara de cristal, azulejos blancos alargados y ventana con árboles; a la derecha cuadro con marco de madera, toalla colgada y una planta alta en un jarrón blanco. En los planos de nuca se ve ese mismo baño, desenfocado.
+
+INTEGRACIÓN: ella está de verdad dentro del baño, grabada con un móvil. La luz de día de la ventana y la cálida del aplique le ilumina la cara, el pelo y los hombros, con sombras suaves naturales. Tamaño y perspectiva correctos respecto al baño, sin bordes recortados ni efecto de fondo pegado. Piel real con poros, pelos sueltos y manos con cinco dedos.
+
+TIRA: es la de @Video1 y @Image3: una lámina adhesiva fina y transparente, casi invisible sobre la piel, con DOS líneas blancas finas, rectas, verticales y separadas, que nunca se cruzan ni se juntan. Siempre son dos, ni una más. Mismo tamaño, misma forma y mismo sitio en la nuca. De @Image3 usa solo la tira, no las manos ni el pelo.
+
+PLANOS, con los mismos movimientos, encuadres y cortes que @Video1:
+- De 0 a 2,8 s: nuca de cerca, con el pelo apartado a un lado. Cámara FIJA, sin zoom y sin acercarse. Una mano sujeta la tira sobre la nuca y la otra retira el protector. Desde el segundo 1 se ven las dos líneas blancas y ella alisa la tira con los dedos.
+- De 2,8 a 4,3 s: de frente, levanta la barbilla, se pasa la mano por debajo y gira la cara.
+- De 4,3 a 5,7 s: primer plano de la cara de lado tocándose el cuello. Después vuelve al frente, baja la mirada y la mano. No gira la cabeza hacia el otro lado.
+- De 5,7 a 7 s: de frente, acerca a la cámara la lámina cuadrada pequeña con protector blanco y la despega con los dedos.
+
+Sin textos, sin subtítulos y sin marcas de agua.

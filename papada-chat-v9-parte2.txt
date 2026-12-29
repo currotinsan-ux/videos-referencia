@@ -1,0 +1,23 @@
+Genera ahora la segunda parte con Muse Video 2, editando el vídeo que te adjunto. 7 segundos, vertical 9:16, 720p, sin audio. Te adjunto: @Video1 = papada-parte2-7s.mp4, @Image1 = papada-mujer9.jpg (la mujer), @Image2 = papada-v9-frente.jpg (ella en el baño), @Image3 = papada-nuca-tira.jpg (la tira), @Image4 = papada-v9-nuca.jpg (su nuca). Usa este prompt tal cual, sin resumirlo, y entrégame el vídeo aquí:
+
+Edita @Video1, no lo continúes. Sustituye a la mujer, su ropa y el baño por los de @Image2, en TODOS los planos, desde el primer fotograma hasta el último.
+
+MUJER: es OTRA persona, la de @Image1 y @Image2, con la cara de @Image1: ojos azul grisáceo oscuro, cejas castañas oscuras y pobladas, cara ovalada, mejillas sonrosadas, piel natural con algún lunar, y pelo castaño oscuro liso con mechones sueltos a los lados de la cara. En los planos de frente lleva el pelo suelto por los hombros. No queda nada de la cara ni del pelo de la mujer de @Video1. También son suyos la nuca, el cuello, las orejas, los brazos y las manos. De @Image1 usa solo a la persona, no la peluquería.
+
+ROPA: no lleva la camiseta blanca de @Video1. Lleva una camiseta azul claro lisa de manga corta y cuello redondo. No lleva la chaqueta gris de @Image1. Por detrás también es azul claro lisa. Es la misma prenda en todos los planos y deja la nuca despejada. En los planos de nuca, su pelo, su nuca y su ropa son los de @Image4.
+
+BAÑO: es el de @Image2, el mismo en todos los planos: a la izquierda espejo redondo con marco negro, mueble de madera con encimera blanca, grifo negro y una planta en maceta negra; al fondo ducha con mampara de cristal, azulejos grandes beige, ducha y grifería negras y ventana pequeña alta; a la derecha pared de azulejos beige grandes. Techo blanco con un foco negro. En los planos de nuca se ve ese mismo baño, desenfocado.
+
+INTEGRACIÓN: ella está de verdad dentro del baño, grabada con un móvil. La luz de la ventana y la del foco del techo le ilumina la cara, el pelo y los hombros, con sombras suaves naturales. Tamaño y perspectiva correctos respecto al baño, sin bordes recortados ni efecto de fondo pegado. Piel real con poros, pelos sueltos y manos con cinco dedos.
+
+TIRA: es la de @Image3 y @Image4: una lámina adhesiva fina y transparente, casi invisible sobre la piel, con DOS líneas blancas finas, rectas, verticales y separadas, que nunca se cruzan ni se juntan. Siempre son dos, ni una más. Mismo tamaño, misma forma y mismo sitio en la nuca. De @Image3 usa solo la tira, no las manos ni el pelo.
+
+PLANOS, con los mismos movimientos, encuadres y cortes que @Video1, sin zoom añadido:
+- De 0 a 1,3 s: de espaldas, lleva la tira a la nuca con las dos manos.
+- De 1,3 a 2,3 s: sujeta la tira, retira el protector y la alisa con los dedos.
+- De 2,3 a 2,7 s: las manos a los lados del cuello.
+- De 2,7 a 5,3 s: de frente, baja las manos, mira a cámara y sonríe poco a poco.
+- De 5,3 a 6,3 s: nuca de cerca, de lado, señala la tira con el dedo sin taparla.
+- De 6,3 a 7 s: gira la cabeza una sola vez hacia la cámara y sonríe de cerca.
+
+Sin textos, sin subtítulos y sin marcas de agua.
