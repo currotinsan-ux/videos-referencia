@@ -1,0 +1,16 @@
+Hazme una foto y un vídeo, los dos en vertical 9:16.
+
+FOTO: parte de la imagen 1 y mantén la misma tienda, la misma dependienta, el datáfono y el encuadre en primera persona. Cambia solo esto:
+- La clienta (solo se ven sus manos) lleva puños de una americana beige y una pulsera dorada fina. Su tarjeta es lila lisa, sin letras ni números.
+- A la izquierda del datáfono está la caja de la imagen 2, de pie, con la tapa mirando a la cámara. Mantén su forma: caja rígida rectangular, más ancha que alta y poco profunda, rosa brillante, borde inferior morado oscuro y "Prinxsu" en letras blancas.
+- Detrás de la caja, junto a la dependienta, hay ya sobre el mostrador una bolsa de papel blanca abierta, vacía, algo más ancha que la caja, con asas de cordón blanco y "Prinxsu" en rosa.
+- Pantalla del datáfono azul lisa, sin letras.
+
+VÍDEO: usa esa foto como fotograma inicial. 8 segundos, 720p, UN SOLO PLANO CONTINUO: sin cortes, sin saltos y sin cambios de encuadre. Grabado con un móvil en la mano, casi fijo, con un temblor muy leve. Todo pasa seguido y a velocidad normal, con ritmo ágil:
+- De 0 a 1,2 s: la clienta acerca la tarjeta al datáfono. Suena un pitido corto y sale una marca verde de pago aceptado.
+- De 1,2 a 2 s: la clienta retira la tarjeta y su mano sale por abajo.
+- De 2 a 4,5 s: la dependienta mira la caja, la coge del mostrador con las dos manos, la levanta y la mete entera en la bolsa blanca. La caja no cambia de forma ni de tamaño y desaparece del mostrador, porque es la misma.
+- De 4,5 a 6 s: la dependienta coge la bolsa por las asas, la acerca a la clienta y sonríe.
+- De 6 a 8 s: las dos manos de la clienta entran desde abajo, cogen la bolsa por las asas y la acercan a la cámara, con "Prinxsu" legible.
+
+Solo hay una caja y una bolsa en todo el vídeo. Nada aparece ni desaparece de golpe. Manos con cinco dedos. Nadie habla. Sonido de tienda suave, el pitido y el roce del papel. Sin música, sin textos sobreimpresos y sin otras marcas.
