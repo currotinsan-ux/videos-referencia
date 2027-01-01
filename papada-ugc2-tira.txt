@@ -1,0 +1,13 @@
+EDITA este vídeo (tira.mp4). No crees uno nuevo ni lo continúes: es una edición del vídeo original, con los mismos 5 planos, los mismos cortes, la misma duración (8,8 segundos) y el mismo encuadre vertical 9:16.
+
+LO QUE NO SE TOCA, tiene que quedar idéntico fotograma a fotograma: la tira (parte central elástica translúcida mate, extremos de película transparente brillante con arruguitas, papel protector azul y blanco), dónde está pegada, cómo la estira la mano hacia atrás, cómo se alisa con los dedos, cómo se quita el papelito azul, las manos, la manicura francesa, los movimientos y la posición del cuello y la cabeza.
+
+CAMBIA SOLO esto, en TODOS los planos:
+1. La camiseta verde pasa a ser un polo azul marino de trabajo, de cuello polo, como el de la mujer de la foto adjunta.
+2. El salón del fondo pasa a ser la cocina de la foto adjunta, desenfocada: armarios claros, encimera, luz cálida.
+3. La mujer pasa a ser la de la foto adjunta: su pelo castaño con algunas canas, recogido con la pinza marrón, su tono de piel y su pendiente pequeño brillante. Conserva la piel real, con poros y arrugas del cuello.
+4. Hay una franja un poco borrosa a la altura de la oreja, resto de un texto borrado: reconstruye ahí la oreja, el pelo y la piel con nitidez.
+
+Planos: 0-1,5 s lado izquierdo, la mano tira del extremo hacia atrás · 1,5-4,5 s alisa con los dedos y sigue tirando · 4,5-6,2 s lado derecho, el pulgar aprieta y la otra mano tira · 6,2-8,8 s quita el papelito azul y alisa.
+
+Sin sonido, sin música, sin textos, sin logotipos. Hazlo con el editor de vídeo, no lo montes ni pegues nada por código.
