@@ -1,0 +1,21 @@
+Cambio de idea: olvida la corrección anterior. Mantén a la misma mujer española (papada-ugc1-mujer.jpg), su ropa y su cocina, pero con esta estructura nueva. Es un vídeo de 15 segundos con TRES planos y corte directo entre ellos, y una sola voz continua.
+
+Primero haz dos fotos 9:16:
+
+FOTO A: la misma mujer, misma cocina, mismo polo azul marino con la tarjeta blanca, pelo recogido con la pinza, cuello limpio SIN nada pegado. Papada clara y natural. Mira a cámara y sostiene en alto con una mano, junto a la cara, LA TIRA.
+
+LA TIRA (fíjate en las fotos y el vídeo adjuntos): cinta de unos 4 cm de ancho, plana, elástica, transparente y brillante, con una punta azul claro en cada extremo. No es un hilo.
+
+FOTO B: primerísimo plano de perfil del cuello y la oreja de ESTA MISMA mujer, de la mandíbula al hombro, con su polo azul marino y su cocina desenfocada detrás. La tira ancha ya está pegada en el lateral del cuello, debajo de la oreja, y sus dedos tiran del otro extremo hacia atrás, hacia la nuca.
+
+Después genera UN solo vídeo vertical 9:16 de 15 segundos, todo en la misma generación, sin montar nada por código:
+
+PLANO 1 (0-5 s), desde la foto A. Móvil apoyado en la encimera. Habla a cámara con prisa, se señala la papada con la mano libre y enseña la tira: "Entro a trabajar en diez minutos y mira qué papada tengo. Menos mal que tengo esto."
+
+PLANO 2 (5-12 s), desde la foto B. Copia la acción del vídeo adjunto (movimiento.mp4), pero con esta mujer, su polo azul y su cocina: pega la tira en el lateral del cuello bajo la oreja, la alisa con los dedos, tira hacia atrás y la cinta se tensa y brilla con pequeñas arrugas; quita el papelito azul; luego el otro lado del cuello, igual. NO se le ve la boca. Su voz SIGUE sonando por encima, como voz en off: "La pego aquí, estiro hacia atrás... y la escondo bajo el pelo. Y el otro lado, igual."
+
+PLANO 3 (12-15 s). Otra vez en la cocina, a cámara, ya con el pelo suelto sobre los hombros tapando la tira del todo, el cuello más tenso y la barbilla más definida, de forma creíble. Gira un poco la cara, sonríe y dice: "Vale... ahora sí."
+
+VOZ: la misma mujer española en los tres planos, acento de España, natural. Audio LIMPIO: voz clara y cercana, a volumen moderado, sin saturar, sin distorsión, sin eco y sin ruido fuerte de fondo.
+
+Di solo esas frases, una vez cada una. Sin música, sin textos, sin subtítulos, sin logotipos. Del material adjunto de la tira no copies a la otra mujer, ni su ropa verde, ni su salón, ni los textos. Manos con cinco dedos.
