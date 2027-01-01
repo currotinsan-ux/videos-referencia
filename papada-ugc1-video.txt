@@ -1,4 +1,4 @@
-La foto está perfecta. Anímala: genera UN vídeo vertical 9:16 de 15 segundos, a partir de esa foto exacta como primer fotograma. Una sola toma seguida, sin cortes ni cambios de plano, móvil fijo apoyado en la encimera. Generado entero como vídeo: no montes ni pegues nada por código.
+Te adjunto la foto de una mujer (papada-ugc1-mujer.jpg) y un vídeo de ritmo (ritmo.mp4). Anima la foto: genera UN vídeo vertical 9:16 de 15 segundos, a partir de esa foto exacta como primer fotograma. Una sola toma seguida, sin cortes ni cambios de plano, móvil fijo apoyado en la encimera. Generado entero como vídeo: no montes ni pegues nada por código.
 
 Estilo: vídeo casero real que una mujer se graba con prisa antes de ir a trabajar. Misma mujer, misma ropa y misma cocina todo el rato. El vídeo adjunto es solo para ver el ritmo y la naturalidad: no copies a esa mujer, ni su idioma, ni su producto, ni sus textos.
 
